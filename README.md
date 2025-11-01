@@ -56,3 +56,8 @@ Git es un sistema de control de versiones, es una herramienta que nos ayuda a ma
 
 ## 7. Para agregar nuevos cambios solo dedemos repetir los pasos 3, 4 y 6.
 ## Usamos ``git add .`` para agregar los cambios a la zona de preparacion
+![img3](img3.png)
+## Luego usamos un commit para guardar con ``git commit -m "mensaje del segundo commit"``
+![img12](img12.png)
+## Y por ultimo usamos ``git push -u origin main`` para agregarlos cambios al repositorio remoto
+![img13](img13.png)
